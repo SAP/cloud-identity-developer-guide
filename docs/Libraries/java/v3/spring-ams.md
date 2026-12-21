@@ -77,7 +77,7 @@ POLICY readSalesOrders_Type {
 ## Usage
 This section explains how to configure the health check and how to enforce authorization decisions by integrating the Authorization Management Service with Spring Security.
 
-### Authorization decision point readiness evaluation
+### Policy decision point readiness evaluation
 
 #### Initial application startup check
 

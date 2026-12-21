@@ -20,8 +20,8 @@ However, if your application consists of multiple microservices, it makes sense 
 The official solution for deploying DCL files to an AMS instance is the *AMS Policies Deployer App*.
 It's a minimalistic Node.js application that uses the credentials for your *identity* service instance and the [deploy-dcl](#deploy-dcl-script) script from the `@sap/ams` Node.js client library to upload the DCL files to AMS.
 
-The deployer app is a minimalistic deployment artefact that is not part of your backend service.
-This separation of concerns allows you to deploy the DCL files independently from your backend service, typically as a pre-step, and to manage the DCL files in a dedicated repository in microservice architectures.
+The deployer app is a minimalistic deployment artifact that is not part of your backend service.
+This separation of concerns allows you to deploy the DCL files independently of your backend service, typically as a pre-step, and to manage the DCL files in a dedicated repository in microservice architectures.
 
 For example, in a monorepo, a typical project structure could look like this, assuming that `bookshop` is your backend service, 
 
@@ -43,7 +43,7 @@ Given this structure, you would typically replace the placeholders in the snippe
 <code v-pre>`{{dclDeployerAppFolder}}`</code>: **ams-policies-deployer**
 
 ### package.json
-The `package.json` from the [ams-dcl-content-deployer](https://www.npmjs.com/package/@sap/ams?activeTab=code) folder of `@sap/ams` is ready to be used for the AMS Policies Deployer App in your project, independently from the languages used in other parts of your project, for example, Java, Javascript or Go.
+The `package.json` from the [ams-dcl-content-deployer](https://www.npmjs.com/package/@sap/ams?activeTab=code) folder of `@sap/ams` is ready to be used for the AMS Policies Deployer App in your project, independently of the languages used in other parts of your project, for example, Java, Javascript or Go.
 
 ::: tip
 You don't need a local Node.js installation for development or deployment because it's not necessary to execute the script locally.
