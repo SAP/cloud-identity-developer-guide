@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # The guide publisher supplies package.json and package-lock.json with the docs.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    groups:
+      actions-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
