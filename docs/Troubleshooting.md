@@ -174,7 +174,7 @@ If you receive an unexpected successful response (HTTP 2xx) when you expect a `4
 
 #### Non-AMS authorization logic
 
-Check if there is any non-AMS authorization logic in your application that could grant access independently from AMS policies.
+Check whether your application contains any non-AMS authorization logic that could grant access independently of AMS policies.
 
 For example, the standard CAP authentication handlers use the list of ias_apis to automatically grant cds roles with the same name in case of technical user tokens.
 
